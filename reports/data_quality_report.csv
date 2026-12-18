@@ -1,0 +1,5 @@
+check,issue_count
+Missing customer ID,10
+Duplicate transaction ID,10
+Negative transaction amount,10
+Invalid category,10

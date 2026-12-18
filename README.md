@@ -67,6 +67,14 @@ The Streamlit dashboard provides:
 - Data quality exception reports
 - Machine learning anomaly results
 - Downloadable CSV reports
+### Dashboard Overview
+
+![Dashboard Overview](screenshots/dashboard_overview.png)
+
+### Machine Learning Anomaly Detection
+
+![Anomaly Detection](screenshots/anomaly_detection.png)
+
 
 ## Installation
 
